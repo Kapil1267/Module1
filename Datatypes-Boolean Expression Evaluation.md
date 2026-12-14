@@ -29,6 +29,7 @@ print("d:", d)
 ```
 
 ## Output
+
 a is False
 b is True
 c: 2
