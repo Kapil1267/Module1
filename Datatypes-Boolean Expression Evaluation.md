@@ -27,8 +27,6 @@ print("b is", b)
 print("c:", c)
 print("d:", d)
 ```
-
-## Output
 ## Output
 
 ```
